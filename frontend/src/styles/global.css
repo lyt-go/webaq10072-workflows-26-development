@@ -270,3 +270,47 @@ h2 {
 .handover-card { margin: .75rem 0; padding: .85rem; border: 1px solid var(--border, #d8e0e5); border-radius: .5rem; }
 .handover-card h3, .handover-card h4 { margin-block: 0 .5rem; }
 .handover-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* 核发范围与回执复核 */
+.scope-tag { display: inline-block; margin-left: .4rem; padding: .12rem .55rem; border-radius: 999px; font-size: 12px; font-weight: 700; vertical-align: middle; }
+.scope-public { background: #e3edfb; color: #174a8b; border: 1px solid #b9d2f2; }
+.scope-internal { background: #f3e9d2; color: #7a4d05; border: 1px solid #e2c98f; }
+.result-tag { display: inline-block; margin-left: .4rem; padding: .12rem .55rem; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.release-box { margin-top: .6rem; padding: .7rem; border: 1px dashed var(--border, #cfdbd5); border-radius: .5rem; background: #f7faf7; display: grid; gap: .55rem; justify-items: start; }
+.release-scope-label { display: grid; gap: .3rem; font-size: 13px; font-weight: 600; }
+.release-scope-label select, .reference-select-label select, .review-note-label input { font: inherit; padding: .45rem .6rem; border: 1px solid #9eafa4; border-radius: 6px; min-width: min(30rem, 100%); }
+.release-actions { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; }
+.release-hint { margin: 0; font-size: 12px; color: var(--muted, #50665e); }
+.catalog-scope-note { font-size: 13px; color: #7a4d05; background: #fdf6e7; border: 1px solid #e2c98f; border-radius: 8px; padding: .5rem .75rem; }
+.receipt-meta { font-size: 12px; color: var(--muted, #50665e); margin: .35rem 0; }
+.receipt-meta code { background: #eef2ef; padding: .05rem .35rem; border-radius: 4px; }
+.review-rules { border: 1px solid #e2c98f; background: #fdf6e7; color: #5c4308; border-radius: 10px; padding: .7rem .9rem; font-size: 13px; line-height: 1.7; margin: .6rem 0 1rem; max-width: 60rem; }
+.file-label { display: grid; gap: .35rem; max-width: 42rem; font-weight: 600; font-size: 14px; }
+.file-label input[type="file"] { font-size: 13px; }
+.receipt-card { border-color: #b9d2f2; }
+.receipt-body { background: #fff; border: 1px solid var(--border, #d8e0e5); border-radius: 8px; padding: .7rem .85rem; }
+.prior-banner { margin: .7rem 0; padding: .6rem .8rem; border-radius: 8px; font-size: 13px; line-height: 1.6; }
+.prior-pending { background: #fef3e2; border: 1px solid #f0c987; color: #7a4d05; }
+.prior-ok { background: #e8f6ec; border: 1px solid #a9dcb8; color: #1b5e21; }
+.reference-panel { margin-top: .8rem; padding: .8rem; border: 1px solid var(--border, #cfdbd5); border-radius: 10px; background: #f8faf8; display: grid; gap: .55rem; justify-items: start; }
+.reference-select-label { display: grid; gap: .3rem; font-size: 13px; font-weight: 600; width: 100%; }
+.reference-compare { width: 100%; display: grid; gap: .4rem; }
+.reference-source { margin: 0; font-size: 12px; color: #344e40; }
+.reference-compare h5 { margin: .2rem 0 0; font-size: 13px; }
+.reference-body { background: #fff; border: 1px solid var(--border, #d8e0e5); border-radius: 8px; padding: .6rem .8rem; max-height: 18rem; overflow: auto; }
+.match-verdict { margin: 0; padding: .5rem .7rem; border-radius: 8px; font-size: 13px; line-height: 1.6; }
+.verdict-ok { background: #e8f6ec; border: 1px solid #a9dcb8; color: #1b5e21; }
+.verdict-bad { background: #fdecea; border: 1px solid #f3b6b0; color: #9b2c2c; }
+.reference-missing { margin: 0; font-size: 13px; color: #9a4b00; }
+.review-note-label { display: grid; gap: .3rem; font-size: 13px; font-weight: 600; margin-top: .8rem; }
+.review-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; }
+.review-history { margin-top: 1.4rem; }
+.check-list { display: grid; gap: .6rem; }
+.check-record { display: block !important; background: #fff; border: 1px solid var(--border, #d8e0e5); border-radius: 10px; padding: .7rem .9rem; }
+.check-head { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-size: 13px; }
+.check-head time { margin-left: auto; color: var(--muted, #50665e); font-size: 12px; }
+.check-note { margin: .4rem 0 0; font-size: 13px; line-height: 1.6; }
+.basis-detail { margin-top: .45rem; font-size: 13px; }
+.basis-detail summary { cursor: pointer; color: #174a8b; font-weight: 600; }
+.basis-body { margin: .5rem 0 0; padding: .6rem .8rem; background: #f6f8fb; border-radius: 8px; max-height: 14rem; overflow: auto; }
+.basis-pending-hint { margin: .35rem 0 0; font-size: 12px; color: #9a4b00; }
